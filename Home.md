@@ -1,15 +1,31 @@
-Welcome to the SOPT_6_SEMINAR wiki!
+## 채팅 텍스트 전송
 
-API 명세서
+| 메소드 | 경로                  | 짧은 설명      |
+| ------ | --------------------- | -------------- |
+| POST | /chat | 채팅 텍스트 전송 |
 
-### BASE URL : http://13.209.233.217:3000
 
-## user
-* [`/auth/signin` - 로그인](로그인)
-* [`/auth/signup` - 회원가입](회원가입)
-  
-## main
-* [`/main/hotel/users/:userIdx` - 숙소 예약일정 조회](숙소예약일정조회)
+### 응답 바디
 
-## chat
-* [`/chat` - 채팅 전송](채팅전송)
+#### SUCCESS :  성공
+
+```json
+
+```
+#### FAIL : DB 오류
+```json
+{
+    "status": 600,
+    "success": false,
+    "message": "DB 오류"
+ }
+```
+#### FAIL : 서버 오류
+```json
+{
+    "status": 500,
+    "success": false,
+    "message" : "Internal Server Error"
+ }
+```
+------
