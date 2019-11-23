@@ -9,8 +9,9 @@ API 명세서
 * [`/auth/signup` - 회원가입](회원가입)
   
 ## main
-* [`/main/hotel/:type` - 숙소 예약일정 조회](숙소예약일정조회)
+* [`/main/users/hotel/:userIdx` - 숙소 예약일정 조회](숙소예약일정조회)
+* [`/main/users/hotel/:userIdx` - 숙소 예약일정 조회](숙소예약일정조회)
 
 
 ## chat
-* [`/chat` - 채팅 조회](채팅조회)
+* [`/chat` - 채팅 전송](채팅전송)
