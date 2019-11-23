@@ -2,7 +2,7 @@ Welcome to the SOPT_6_SEMINAR wiki!
 
 API 명세서
 
-### BASE URL : http://서버:3000
+### BASE URL : http://13.209.233.217:3000
 
 ## user
 * [`/auth/signin` - 로그인](로그인)
