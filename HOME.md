@@ -1,5 +1,5 @@
 # BASE URL
-### [http://13.124.195.67:3000](http://13.124.195.67:3000)
+### [http://13.209.233.217:3000](http://13.209.233.217:3000)
 
 # Reservation
 ### [숙소예약일정조회](https://github.com/dgu-pmos/SOPT_6_SEMINAR/wiki/숙소예약일정조회)
